@@ -39,6 +39,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SITE = os.path.join(ROOT, "site")
 SRC = os.path.join(SITE, "tools", "pages")
